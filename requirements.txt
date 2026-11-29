@@ -1,7 +1,6 @@
-@'
 Flask
 pymongo
 python-dotenv
 requests
 geopy
-'@ | Set-Content -Encoding UTF8 requirements.txt
+gunicorn
